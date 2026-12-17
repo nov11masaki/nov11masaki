@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <h3> Science & Math Education Researcher | 🤖 Generative AI</h3>
+  <h3> Science & Math Education Researcher |  Generative AI</h3>
   <p>
     最新の情報技術を用いた新たな教育システムを構築し，実践しています。<br>
     学習者の思考を「可視化」し，振り返りや評価に活用する手立てを研究中。
